@@ -1,0 +1,731 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPRINT 5.0 Listening & Reading — IELTS kursi | G'anisher Otaboyev</title>
+<meta name="description" content="IELTS Sprint 5.0: Listening + Reading + Vocabulary. G'anisher Otaboyev (IELTS 8.5, CELTA) bilan jonli darslar, Blind Test texnikasi, kunlik hisobot va reyting.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Layout: dark premium, aurora glows, glass cards; yorqin gradient CTA band */
+:root{
+  --bg:#050716; --bg2:#0a0e2a; --glass:rgba(255,255,255,.045); --glass2:rgba(255,255,255,.08);
+  --line:rgba(255,255,255,.1); --text:#eef0ff; --muted:#9aa3c9;
+  --indigo:#6366f1; --violet:#8b5cf6; --sky:#38bdf8; --amber:#fbbf24; --emerald:#34d399; --rose:#fb7185;
+  --grad:linear-gradient(135deg,#6366f1,#8b5cf6 55%,#38bdf8);
+  --gold:linear-gradient(135deg,#fde68a,#fbbf24 60%,#f59e0b);
+  --r:22px; --d:'Sora',system-ui,sans-serif; --b:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px;color-scheme:dark}
+body{font-family:var(--b);color:var(--text);background:var(--bg);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.num{font-variant-numeric:tabular-nums;font-feature-settings:"tnum"}
+.wrap{width:min(1180px,92%);margin-inline:auto;position:relative}
+section{padding:96px 0;position:relative}
+h1,h2,h3,h4{font-family:var(--d);line-height:1.12;letter-spacing:-.025em}
+h2{font-size:clamp(1.85rem,4vw,2.9rem);font-weight:700;margin-bottom:14px;text-wrap:balance}
+.grad-t{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.gold-t{background:var(--gold);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.76rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);background:rgba(251,191,36,.1);border:1px solid rgba(251,191,36,.25);padding:7px 14px;border-radius:99px;margin-bottom:18px}
+.eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--amber);box-shadow:0 0 10px var(--amber)}
+.lead{color:var(--muted);font-size:1.1rem;max-width:620px}
+.head{margin-bottom:52px}
+.glass{background:var(--glass);border:1px solid var(--line);border-radius:var(--r);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:inherit;font-weight:700;border:0;cursor:pointer;border-radius:14px;padding:16px 28px;transition:transform .2s,box-shadow .2s,background .2s;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:var(--gold);color:#1a1200;box-shadow:0 10px 30px rgba(251,191,36,.3)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(251,191,36,.45)}
+.btn-ghost{background:var(--glass2);color:#fff;border:1px solid var(--line)}
+.btn-ghost:hover{border-color:rgba(255,255,255,.35);transform:translateY(-3px)}
+.btn-sm{padding:11px 20px;font-size:.9rem;border-radius:12px}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+
+/* aurora backdrop */
+.aurora{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.aurora i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55}
+.aurora .a1{width:560px;height:560px;background:#4f46e5;left:-160px;top:-120px}
+.aurora .a2{width:520px;height:520px;background:#7c3aed;right:-120px;top:60px;opacity:.45}
+.aurora .a3{width:420px;height:420px;background:#0ea5e9;right:25%;bottom:-200px;opacity:.28}
+.gridbg{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse 70% 60% at 50% 30%,#000,transparent 75%);mask-image:radial-gradient(ellipse 70% 60% at 50% 30%,#000,transparent 75%);opacity:.5;z-index:0;pointer-events:none}
+
+.demo{background:linear-gradient(90deg,#1e1b4b,#312e81,#1e1b4b);color:#c7c9f5;text-align:center;font-size:.78rem;padding:8px 12px;border-bottom:1px solid var(--line)}
+.demo b{color:var(--amber)}
+
+/* nav */
+header{position:sticky;top:0;z-index:60;background:rgba(5,7,22,.72);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:20px;height:72px}
+.logo{font-family:var(--d);font-weight:800;font-size:1.2rem;display:flex;align-items:center;gap:8px;letter-spacing:-.02em}
+.logo i{font-style:normal;background:var(--gold);color:#1a1200;padding:2px 9px;border-radius:9px;font-size:.95rem}
+.badge-inst{display:flex;align-items:center;gap:10px;font-size:.76rem;color:var(--muted);border-left:1px solid var(--line);padding-left:16px;line-height:1.3}
+.av-sm{width:36px;height:36px;border-radius:50%;overflow:hidden;border:2px solid var(--amber);flex:none}
+.av-sm img{width:100%;height:100%;object-fit:cover;transform:scale(1.08)}
+.badge-inst b{display:block;color:#fff;font-size:.82rem}
+.links{display:flex;gap:4px;margin-left:auto}
+.links a{padding:9px 14px;border-radius:10px;font-weight:600;font-size:.9rem;color:var(--muted);transition:.15s}
+.links a:hover{background:var(--glass2);color:#fff}
+.nav-cta{display:flex;align-items:center;gap:12px}
+.tg-link{font-weight:600;font-size:.86rem;color:var(--sky)}
+.burger{display:none;background:var(--glass);border:1px solid var(--line);color:#fff;border-radius:10px;width:42px;height:42px;font-size:1.2rem;cursor:pointer}
+
+/* hero */
+.hero{padding:70px 0 90px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(2.2rem,5.2vw,4rem);font-weight:800;margin-bottom:22px;text-wrap:balance}
+.sub{font-size:1.12rem;color:var(--muted);max-width:540px;margin-bottom:30px}
+.sub b{color:#fff}
+.ctas{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:32px}
+.pills{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:540px}
+.pill{display:flex;align-items:center;gap:10px;padding:12px 16px;font-weight:600;font-size:.88rem;border-radius:14px}
+.pill span{font-size:1.15rem}
+.cohort{display:flex;gap:22px;flex-wrap:wrap;margin-top:26px;font-size:.88rem;color:var(--muted)}
+.cohort b{color:var(--amber)}
+
+.stage{position:relative;aspect-ratio:1/1.08;max-width:520px;margin-inline:auto;width:100%}
+.ring{position:absolute;inset:4% 8% 14%;border-radius:50%;padding:5px;background:conic-gradient(from 200deg,#6366f1,#38bdf8,#fbbf24,#8b5cf6,#6366f1);animation:spin 14s linear infinite;box-shadow:0 0 90px rgba(99,102,241,.55)}
+.ring .in{width:100%;height:100%;border-radius:50%;overflow:hidden;background:#0a0e2a;border:6px solid var(--bg);animation:spin 14s linear infinite reverse}
+.ring img{width:100%;height:100%;object-fit:cover;transform:scale(1.07)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.fc{position:absolute;padding:12px 16px;border-radius:16px;background:rgba(14,18,48,.78);border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 18px 40px rgba(0,0,0,.4);animation:bob 5s ease-in-out infinite}
+.fc small{display:block;color:var(--muted);font-size:.7rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.fc b{font-family:var(--d);font-size:1.5rem;display:block;line-height:1.15}
+.fc.c1{left:-4%;top:14%}
+.fc.c2{right:-3%;top:38%;animation-delay:-1.5s}
+.fc.c3{left:2%;bottom:26%;animation-delay:-3s}
+.fc.c4{left:50%;bottom:0;transform:translateX(-50%);animation:none;display:flex;align-items:center;gap:12px;white-space:nowrap}
+.fc.c4 .nm{font-family:var(--d);font-weight:700;font-size:1.02rem}
+.fc.c4 .chips{display:flex;gap:6px;margin-top:4px}
+.chip{font-size:.68rem;font-weight:800;padding:3px 9px;border-radius:99px;background:rgba(251,191,36,.15);color:var(--amber);border:1px solid rgba(251,191,36,.3)}
+.chip.g{background:rgba(52,211,153,.12);color:var(--emerald);border-color:rgba(52,211,153,.3)}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.fc.c4{animation:none}
+.tag-demo{position:absolute;right:6%;top:2%;font-size:.68rem;font-weight:800;background:var(--amber);color:#1a1200;padding:5px 11px;border-radius:99px}
+
+/* ticker */
+.ticker{border-block:1px solid var(--line);background:rgba(255,255,255,.025);overflow:hidden;padding:18px 0;position:relative;z-index:1}
+.ticker-track{display:flex;gap:48px;width:max-content;animation:marq 38s linear infinite;font-family:var(--d);font-weight:600;color:var(--muted);font-size:1rem;white-space:nowrap}
+.ticker-track span::before{content:"✦";color:var(--amber);margin-right:48px}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* modules */
+#modullar{background:linear-gradient(180deg,var(--bg),var(--bg2))}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+.tab{font:inherit;font-weight:700;font-size:.92rem;padding:13px 22px;border-radius:14px;border:1px solid var(--line);background:var(--glass);color:var(--muted);cursor:pointer;transition:.2s}
+.tab:hover{color:#fff;border-color:rgba(255,255,255,.3)}
+.tab[aria-selected=true]{background:var(--grad);color:#fff;border-color:transparent;box-shadow:0 10px 28px rgba(99,102,241,.4)}
+.panel{display:none;animation:fade .4s}
+.panel.on{display:grid;grid-template-columns:1.1fr .9fr;gap:24px}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.box{padding:32px}
+.box h3{font-size:1.5rem;margin-bottom:6px}
+.box>p{color:var(--muted);margin-bottom:20px}
+.feat{list-style:none;display:grid;gap:16px}
+.feat li{display:flex;gap:14px;align-items:flex-start}
+.feat li::before{content:"✓";flex:none;width:26px;height:26px;border-radius:50%;background:rgba(52,211,153,.15);color:var(--emerald);border:1px solid rgba(52,211,153,.35);font-weight:800;font-size:.78rem;display:grid;place-items:center;margin-top:2px}
+.feat b{color:#fff}
+.feat span{color:var(--muted);font-size:.92rem;display:block}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.tags span{background:rgba(99,102,241,.15);color:#c7c9ff;border:1px solid rgba(99,102,241,.3);font-size:.78rem;font-weight:600;padding:6px 12px;border-radius:99px}
+.callout{border-radius:var(--r);padding:32px;background:linear-gradient(155deg,rgba(99,102,241,.35),rgba(139,92,246,.18) 60%,rgba(56,189,248,.12));border:1px solid rgba(139,92,246,.4);position:relative;overflow:hidden}
+.callout::after{content:"";position:absolute;width:220px;height:220px;right:-80px;top:-80px;background:var(--amber);filter:blur(90px);opacity:.25}
+.callout h4{font-size:1.15rem;margin-bottom:14px;position:relative}
+.callout ol{padding-left:20px;display:grid;gap:12px;font-size:.93rem;color:#d7d9ff;position:relative}
+.callout ol b{color:var(--amber)}
+.callout .note{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);font-size:.86rem;color:#c3c6f0;position:relative}
+.wordcard{perspective:900px;height:150px;cursor:pointer;margin-bottom:14px;position:relative}
+.wordcard-in{position:relative;width:100%;height:100%;transition:transform .6s;transform-style:preserve-3d}
+.wordcard.flip .wordcard-in{transform:rotateY(180deg)}
+.wordcard-in>div{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:16px;display:grid;place-content:center;text-align:center;padding:14px}
+.wf{background:rgba(255,255,255,.1);border:1px solid var(--line);color:#fff;font-family:var(--d);font-size:1.7rem;font-weight:700}
+.wf small{display:block;font-family:var(--b);font-size:.76rem;font-weight:500;color:var(--muted)}
+.wb{background:var(--gold);transform:rotateY(180deg);color:#2a1d00;font-weight:700}
+.wb small{display:block;font-weight:500;margin-top:6px}
+.rep{display:flex;gap:6px;margin-top:10px;position:relative}
+.rep span{flex:1;text-align:center;font-size:.72rem;font-weight:700;background:rgba(255,255,255,.1);border-radius:8px;padding:6px 0}
+
+/* instructor */
+.inst{background:radial-gradient(900px 500px at 15% 50%,rgba(99,102,241,.3),transparent 60%),var(--bg2)}
+.inst-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center}
+.photo{position:relative;max-width:460px;margin-inline:auto;width:100%}
+.photo::before{content:"";position:absolute;inset:-14px;border-radius:50%;background:conic-gradient(from 90deg,#6366f1,#38bdf8,#fbbf24,#8b5cf6,#6366f1);filter:blur(24px);opacity:.55}
+.photo .pic{position:relative;aspect-ratio:1;border-radius:50%;overflow:hidden;border:6px solid var(--bg2);box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.photo img{width:100%;height:100%;object-fit:cover;transform:scale(1.07)}
+.photo .b1,.photo .b2{position:absolute;padding:12px 18px;border-radius:16px;background:rgba(14,18,48,.82);border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 16px 36px rgba(0,0,0,.4);font-family:var(--d);font-weight:800}
+.photo .b1{left:-6%;bottom:12%}.photo .b2{right:-6%;top:10%}
+.photo small{display:block;font-family:var(--b);font-weight:600;color:var(--muted);font-size:.7rem}
+.b1 big,.b2 big{font-size:1.6rem}
+.quote{border-left:3px solid var(--amber);padding:4px 0 4px 20px;font-family:var(--d);font-size:1.2rem;color:#fff;font-weight:600;margin:24px 0;line-height:1.4}
+.inst p.t{color:var(--muted)}
+.cred{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+.cred div{padding:18px;border-radius:16px;background:var(--glass);border:1px solid var(--line);transition:.2s}
+.cred div:hover{border-color:rgba(251,191,36,.5);transform:translateY(-3px)}
+.cred b{display:block;color:#fff;margin-bottom:2px}
+.cred span{font-size:.87rem;color:var(--muted)}
+
+/* bonuses */
+#bonuslar{background:linear-gradient(180deg,var(--bg2),var(--bg))}
+.bgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.bonus{padding:28px 24px;border-radius:var(--r);background:var(--glass);border:1px solid var(--line);position:relative;transition:.3s;overflow:hidden}
+.bonus::before{content:"";position:absolute;inset:0;background:radial-gradient(300px 200px at 50% -20%,rgba(251,191,36,.22),transparent 70%);opacity:0;transition:.3s}
+.bonus:hover{transform:translateY(-8px);border-color:rgba(251,191,36,.5);box-shadow:0 24px 50px rgba(0,0,0,.4)}
+.bonus:hover::before{opacity:1}
+.bonus .n{position:absolute;right:16px;top:8px;font-family:var(--d);font-size:3.8rem;font-weight:800;color:rgba(255,255,255,.05)}
+.bonus .ic{width:56px;height:56px;border-radius:16px;background:var(--gold);display:grid;place-items:center;font-size:1.6rem;margin-bottom:18px;position:relative;box-shadow:0 10px 24px rgba(251,191,36,.3)}
+.bonus h3{font-size:1.08rem;margin-bottom:8px;position:relative}
+.bonus p{color:var(--muted);font-size:.9rem;position:relative}
+.bonus .val{display:inline-block;margin-top:14px;font-size:.72rem;font-weight:800;letter-spacing:.06em;color:var(--emerald);background:rgba(52,211,153,.12);border:1px solid rgba(52,211,153,.3);padding:4px 11px;border-radius:99px;position:relative}
+.stack{margin-top:28px;border-radius:var(--r);padding:24px 30px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:linear-gradient(90deg,rgba(251,191,36,.14),rgba(139,92,246,.18));border:1px solid rgba(251,191,36,.3)}
+.stack s{color:var(--muted)}.stack b{font-family:var(--d);font-size:1.6rem}
+
+/* results */
+#natija{background:radial-gradient(800px 400px at 90% 20%,rgba(139,92,246,.25),transparent 60%),var(--bg)}
+.res-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:start}
+.cards3{display:grid;gap:16px}
+.res{padding:22px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;transition:.25s}
+.res:hover{transform:translateX(6px);border-color:rgba(99,102,241,.5)}
+.av{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font-family:var(--d);font-weight:800;color:#fff;font-size:1.05rem}
+.res h4{font-size:1.05rem}
+.res p{font-size:.88rem;color:var(--muted);margin-top:4px}
+.delta{display:flex;align-items:center;gap:8px;margin:8px 0;font-family:var(--d);font-weight:700;flex-wrap:wrap;color:var(--muted)}
+.delta .f{background:rgba(255,255,255,.08);padding:3px 11px;border-radius:9px;font-size:.95rem}
+.delta .t{background:rgba(52,211,153,.15);color:var(--emerald);padding:3px 11px;border-radius:9px;font-size:.95rem;border:1px solid rgba(52,211,153,.3)}
+.delta small{color:var(--muted);font-family:var(--b);font-weight:600;width:100%;text-transform:uppercase;letter-spacing:.06em;font-size:.7rem}
+.lb{overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.4)}
+.lb-h{padding:20px 22px;display:flex;justify-content:space-between;align-items:center;background:var(--grad)}
+.lb-h b{font-family:var(--d);font-size:1.1rem}.lb-h span{font-size:.7rem;background:#fff;color:#2b2b7a;padding:3px 10px;border-radius:99px;font-weight:800}
+table{width:100%;border-collapse:collapse;font-size:.88rem}
+th{text-align:left;font-size:.68rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);padding:13px 14px}
+td{padding:13px 14px;border-top:1px solid var(--line)}
+tbody tr:first-child td{background:rgba(251,191,36,.08)}
+tbody tr:hover td{background:var(--glass2)}
+.medal{font-size:1.15rem}
+.acc{display:inline-block;min-width:46px;text-align:center;font-weight:700;color:var(--emerald);background:rgba(52,211,153,.12);padding:2px 8px;border-radius:8px}
+.lb-note{padding:13px 18px;font-size:.76rem;color:var(--muted);border-top:1px solid var(--line)}
+
+/* booking */
+.book{background:linear-gradient(135deg,#312e81 0,#5b21b6 50%,#1d4ed8 100%);overflow:hidden}
+.book::before{content:"";position:absolute;width:600px;height:600px;border-radius:50%;background:var(--amber);filter:blur(140px);opacity:.22;left:-200px;bottom:-250px}
+.book-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start;position:relative;z-index:1}
+.book .lead{color:#dcdcff}
+.price{margin:26px 0;border-radius:var(--r);padding:26px;background:rgba(5,7,22,.4);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.price .big{font-family:var(--d);font-size:2.8rem;font-weight:800;margin:4px 0}
+.price .big small{font-size:1rem;font-weight:500;color:#cfd1ff}
+.price p{color:#cfd1ff;font-size:.9rem}
+.timer{display:flex;gap:10px;margin-top:18px}
+.timer div{flex:1;background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:14px;text-align:center;padding:12px 0}
+.timer b{font-family:var(--d);font-size:1.6rem;display:block}
+.timer small{font-size:.66rem;color:#cfd1ff;text-transform:uppercase;letter-spacing:.08em}
+.seats{margin-top:18px;font-size:.85rem;color:#e7e8ff}
+.track{height:9px;background:rgba(255,255,255,.12);border-radius:9px;overflow:hidden;margin-top:8px}
+.fill{height:100%;width:0;border-radius:9px;background:var(--grad);transition:width 1.5s cubic-bezier(.2,.8,.2,1)}
+.fill.a{background:var(--gold)}.fill.e{background:linear-gradient(90deg,#10b981,#34d399)}
+.support{display:flex;gap:14px;align-items:center;background:var(--gold);color:#1a1200;border-radius:var(--r);padding:20px 22px;margin-top:24px;box-shadow:0 16px 40px rgba(251,191,36,.3)}
+.support .ic{font-size:1.9rem}
+.support small{display:block;font-weight:700;opacity:.75}
+.support b{font-family:var(--d);font-size:1.25rem}
+.support a{margin-left:auto;background:#0a0e2a;color:#fff;padding:11px 18px;border-radius:12px;font-weight:700;font-size:.88rem}
+.formcard{background:#fff;color:#0f1330;border-radius:26px;padding:34px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.formcard h3{font-size:1.5rem;margin-bottom:6px;color:#1b1f5e}
+.formcard>form>p{color:#5b6182;font-size:.92rem;margin-bottom:22px}
+.f{margin-bottom:16px}
+.f label{display:block;font-weight:700;font-size:.85rem;margin-bottom:6px}
+.f label em{font-style:normal;font-weight:500;color:#6b7194}
+.f input,.f select{width:100%;font:inherit;color:#0f1330;padding:14px 15px;border:1.5px solid #dfe3f3;border-radius:13px;background:#f7f8fd;transition:.15s}
+.f input:focus,.f select:focus{outline:none;border-color:var(--indigo);background:#fff;box-shadow:0 0 0 4px rgba(99,102,241,.16)}
+.f.err input,.f.err select{border-color:#e11d48;background:#fff5f7}
+.f .msg{display:none;color:#e11d48;font-size:.8rem;margin-top:5px;font-weight:600}
+.f.err .msg{display:block}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.formcard .btn{width:100%;font-size:1.05rem;padding:17px}
+.fine{font-size:.76rem;color:#6b7194;text-align:center;margin-top:12px}
+.ok{display:none;text-align:center}
+.ok.show{display:block;animation:fade .5s}
+.tick{width:76px;height:76px;border-radius:50%;background:#dcfaee;color:#10b981;font-size:2.3rem;display:grid;place-items:center;margin:0 auto 14px;font-weight:800}
+.sum{text-align:left;background:#f4f5fc;border:1px solid #e4e7f2;border-radius:16px;padding:6px 18px;margin:18px 0}
+.sum div{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px dashed #d9dcee;font-size:.9rem}
+.sum div:last-child{border:0}
+.sum span{color:#6b7194}.sum b{text-align:right}
+.steps{text-align:left;padding-left:20px;display:grid;gap:8px;font-size:.9rem;color:#5b6182;margin-bottom:18px}
+.steps b{color:#0f1330}
+.formcard .btn-ghost{background:#eef0fb;color:#1b1f5e;border-color:#dfe3f3}
+
+/* faq */
+#savollar{background:var(--bg)}
+.faq{max-width:820px;margin-inline:auto}
+details{background:var(--glass);border:1px solid var(--line);border-radius:16px;margin-bottom:12px;transition:.25s}
+details:hover{border-color:rgba(255,255,255,.25)}
+details[open]{background:var(--glass2);border-color:rgba(139,92,246,.5)}
+summary{cursor:pointer;list-style:none;padding:20px 24px;font-family:var(--d);font-weight:600;display:flex;justify-content:space-between;gap:14px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;color:var(--amber);transition:.25s;flex:none}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 24px 22px;color:var(--muted)}
+details p a{color:var(--sky);font-weight:700}
+
+footer{background:#03040f;border-top:1px solid var(--line);color:var(--muted);padding:38px 0;font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer b{color:#fff}footer a{color:var(--amber);font-weight:700}
+
+.mcta{display:none}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media(max-width:980px){
+  .hero-grid,.panel.on,.inst-grid,.res-grid,.book-grid{grid-template-columns:1fr}
+  .bgrid{grid-template-columns:1fr 1fr}
+  .hero{padding-top:28px}
+  .hero-grid{gap:18px}
+  .stage{order:-1;max-width:380px;aspect-ratio:1/1.02;margin-bottom:8px}
+  .ring{inset:2% 8% 16%}
+}
+@media(max-width:860px){
+  .links,.nav-cta .tg-link,.badge-inst{display:none}
+  .burger{display:block}
+  .nav-cta{margin-left:auto}
+  .links.open{display:flex;flex-direction:column;position:absolute;top:72px;left:0;right:0;background:rgba(5,7,22,.97);padding:12px 4%;border-bottom:1px solid var(--line)}
+}
+@media(max-width:560px){
+  section{padding:64px 0}
+  .pills,.row2,.cred,.bgrid{grid-template-columns:1fr}
+  .nav-cta .btn{padding:10px 14px;font-size:.82rem}
+  .formcard{padding:24px}
+  .support{flex-wrap:wrap}.support a{margin-left:0;width:100%;text-align:center}
+  .fc{padding:9px 12px}.fc b{font-size:1.15rem}
+  .fc.c1{left:0}.fc.c2{right:0}
+  .photo .b1{left:0}.photo .b2{right:0}
+  .mcta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:55;background:rgba(5,7,22,.92);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:10px 4%;gap:10px}
+  .mcta .btn{flex:1;padding:13px 10px}
+  body{padding-bottom:72px}
+  th:nth-child(5),td:nth-child(5){display:none}
+  .timer b{font-size:1.3rem}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<div class="demo">🧪 <b>DEMO:</b> narx, sanalar, natijalar va reyting — namunaviy ma'lumotlar. Mijoz tomonidan o'zgartiriladi.</div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo">SPRINT <i class="num">5.0</i></a>
+    <div class="badge-inst">
+      <div class="av-sm"><img src="ganisher.jpg" alt="G'anisher Otaboyev"></div>
+      <div><b>G'anisher Otaboyev</b>IELTS 8.5 • CELTA</div>
+    </div>
+    <nav class="links" id="links" aria-label="Asosiy menyu">
+      <a href="#modullar">Modullar</a>
+      <a href="#natija">Natija va Reyting</a>
+      <a href="#bonuslar">Bonuslar</a>
+      <a href="#savollar">Savollar</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="tg-link" href="https://t.me/otaboyevv_admin" target="_blank" rel="noopener">@otaboyevv_admin</a>
+      <a href="#joy" class="btn btn-primary btn-sm">Joy band qilish</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Menyuni ochish" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="aurora"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div>
+  <div class="gridbg"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">IELTS Sprint 5.0 • Yangi oqim</span>
+      <h1>Listening, Reading va Vocabulary — <span class="grad-t">tizim bilan</span> <span class="gold-t">8+</span> ga</h1>
+      <p class="sub"><b>IELTS 8.5, CELTA</b> sertifikatli ustoz G'anisher Otaboyev bilan jonli darslar, Blind Test texnikasi va har kunlik nazorat. Ezberlamang — texnikani o'rganing.</p>
+      <div class="ctas">
+        <a href="#joy" class="btn btn-primary">Joy band qilish →</a>
+        <a href="#modullar" class="btn btn-ghost">Dastur bilan tanishish</a>
+      </div>
+      <div class="pills">
+        <div class="pill glass"><span>🎥</span>Jonli darslar</div>
+        <div class="pill glass"><span>🎧</span>Blind Test texnikasi</div>
+        <div class="pill glass"><span>📊</span>Kunlik hisobot & Reyting</div>
+        <div class="pill glass"><span>🎁</span>3 oylik IELTStation.com</div>
+      </div>
+      <div class="cohort num">
+        <span>📅 Boshlanish: <b>15-dekabr</b></span>
+        <span>⏱ <b>6 haftalik</b> intensiv sprint</span>
+      </div>
+    </div>
+
+    <div class="stage">
+      <div class="ring"><div class="in"><img src="ganisher.jpg" alt="G'anisher Otaboyev — IELTS 8.5, CELTA"></div></div>
+      <div class="fc c1 num"><small>Listening</small><b class="gold-t">7.5</b></div>
+      <div class="fc c2 num"><small>Blind Test</small><b style="color:var(--emerald)">86%</b></div>
+      <div class="fc c3 num"><small>Streak</small><b>🔥 18 kun</b></div>
+      <div class="fc c4">
+        <div><div class="nm">G'anisher Otaboyev</div><div class="chips"><span class="chip">IELTS 8.5</span><span class="chip g">CELTA</span></div></div>
+      </div>
+      <span class="tag-demo">DEMO</span>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>Jonli darslar</span><span>Blind Test texnikasi</span><span>IELTS podcastlar</span><span>Kunlik hisobot</span><span>Haftalik reyting</span><span>Spaced Repetition</span><span>IELTStation.com 3 oy</span><span>Haftalik sovg'alar</span>
+    <span>Jonli darslar</span><span>Blind Test texnikasi</span><span>IELTS podcastlar</span><span>Kunlik hisobot</span><span>Haftalik reyting</span><span>Spaced Repetition</span><span>IELTStation.com 3 oy</span><span>Haftalik sovg'alar</span>
+  </div>
+</div>
+
+<!-- WEEKLY CARD -->
+<section style="padding:70px 0 0;background:var(--bg)">
+  <div class="wrap">
+    <div class="glass reveal" style="padding:28px;display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center" id="pc">
+      <div style="text-align:center;min-width:130px">
+        <div class="eyebrow" style="margin:0 0 10px">Haftalik karta</div>
+        <div class="num" style="font-family:var(--d);font-size:.9rem;color:var(--muted)">3-hafta • Madina R.</div>
+        <div class="num" style="font-family:var(--d);font-size:2.4rem;font-weight:800;color:var(--amber)">#2</div>
+        <div style="font-size:.78rem;color:var(--emerald);font-weight:700">+3 pog'ona</div>
+      </div>
+      <div style="display:grid;gap:14px">
+        <div><div style="display:flex;justify-content:space-between;font-weight:600;font-size:.88rem"><span>🎧 Listening</span><span class="num">7.0 / 8.0</span></div><div class="track"><div class="fill" data-w="82"></div></div></div>
+        <div><div style="display:flex;justify-content:space-between;font-weight:600;font-size:.88rem"><span>📖 Reading</span><span class="num">6.5 / 8.0</span></div><div class="track"><div class="fill a" data-w="70"></div></div></div>
+        <div><div style="display:flex;justify-content:space-between;font-weight:600;font-size:.88rem"><span>🧠 Vocabulary</span><span class="num">412 so'z</span></div><div class="track"><div class="fill e" data-w="88"></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MODULES -->
+<section id="modullar">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow">Dastur</span>
+      <h2>To'rt ustun — <span class="grad-t">bitta natija</span></h2>
+      <p class="lead">Har bir modul aniq maqsadga ega: texnika o'rgatadi, mashq qildiradi va natijangizni har kuni o'lchaydi.</p>
+    </div>
+
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" aria-selected="true" data-t="p1">🎧 Listening</button>
+      <button class="tab" role="tab" aria-selected="false" data-t="p2">📖 Reading</button>
+      <button class="tab" role="tab" aria-selected="false" data-t="p3">🧠 Vocabulary Builder</button>
+      <button class="tab" role="tab" aria-selected="false" data-t="p4">📊 Hisobot & Reyting</button>
+    </div>
+
+    <div class="panel on" id="p1" role="tabpanel">
+      <div class="box glass">
+        <h3>Listening</h3><p>Eshitganingizni emas, kerakli javobni "ushlashni" o'rganasiz.</p>
+        <ul class="feat">
+          <li><div><b>Savol turlari bo'yicha jonli darslar</b><span>Form completion, MCQ, Map/Plan, Matching — har biri uchun alohida strategiya.</span></div></li>
+          <li><div><b>IELTS mavzularidagi podcastlar</b><span>Real mavzular, turli aksentlar. Yo'lda yoki sportda ham mashq qiling.</span></div></li>
+          <li><div><b>Blind Test texnikasi</b><span>Savollarni ko'rmasdan tinglab, diqqat va aniqlikni oshiruvchi mashq.</span></div></li>
+        </ul>
+        <div class="tags"><span>Form Completion</span><span>Multiple Choice</span><span>Map / Plan</span><span>Matching</span></div>
+      </div>
+      <div class="callout">
+        <h4>🙈 Blind Test qanday ishlaydi?</h4>
+        <ol>
+          <li><b>Savolsiz tinglang.</b> Audio qo'yiladi, savollar yashirin — faqat ovozga e'tibor.</li>
+          <li><b>Eshitganingizni yozing.</b> Raqamlar, ismlar, kalit so'zlarni qayd etasiz.</li>
+          <li><b>Savollarni oching.</b> Javoblaringiz bilan solishtirasiz va xatolar tahlil qilinadi.</li>
+        </ol>
+        <p class="note">Natija: quloq fokusi kuchayadi, "chalg'ish" kamayadi, aniqlik foizi haftama-hafta o'sadi.</p>
+      </div>
+    </div>
+
+    <div class="panel" id="p2" role="tabpanel">
+      <div class="box glass">
+        <h3>Reading</h3><p>60 daqiqada 40 savol — vaqtni boshqarish va to'g'ri strategiya bilan.</p>
+        <ul class="feat">
+          <li><div><b>Savol turlari bo'yicha jonli darslar</b><span>Har bir tur uchun qadam-baqadam yondashuv va vaqt rejasi.</span></div></li>
+          <li><div><b>Maqolalar va mashqlar</b><span>Akademik/IELTS darajasidagi tanlangan maqolalar + maqsadli mashqlar.</span></div></li>
+          <li><div><b>Skimming & Scanning</b><span>Matnni tez "skanerlash" va kerakli joyni topish ko'nikmasi.</span></div></li>
+        </ul>
+        <div class="tags"><span>True / False / Not Given</span><span>Matching Headings</span><span>Matching Information</span><span>Summary Completion</span></div>
+      </div>
+      <div class="callout">
+        <h4>⚡ Nega T/F/NG da xato qilinadi?</h4>
+        <ol>
+          <li><b>Faktni emas, gapni solishtiring.</b> Savol matnda aynan nima deyilganini toping.</li>
+          <li><b>"Not Given" — bu "False" emas.</b> Ma'lumot umuman yo'q bo'lsa NG.</li>
+          <li><b>Taxmin qilmang.</b> Faqat matndagi dalilga tayaning.</li>
+        </ol>
+        <p class="note">Darslarda bu qoidalar real misollarda amalda mashq qilinadi.</p>
+      </div>
+    </div>
+
+    <div class="panel" id="p3" role="tabpanel">
+      <div class="box glass">
+        <h3>Vocabulary Builder</h3><p>So'zlar passiv xotirada emas, faol nutqingizda qolishi uchun.</p>
+        <ul class="feat">
+          <li><div><b>O'z lug'atingiz</b><span>Darslar va mashqlardan topgan so'zlaringizni shaxsiy bankka qo'shasiz.</span></div></li>
+          <li><div><b>Har kuni o'yinlar</b><span>Qisqa, qiziqarli mini-o'yinlar — 5-7 daqiqa, zerikarli emas.</span></div></li>
+          <li><div><b>So'zlar takrorlanadi</b><span>Spaced repetition: unutish arafasida so'z qayta ko'rsatiladi.</span></div></li>
+        </ul>
+        <div class="tags"><span>Personal Word Bank</span><span>Daily Games</span><span>Spaced Repetition</span></div>
+      </div>
+      <div class="callout">
+        <h4>🃏 Sinab ko'ring — kartani bosing</h4>
+        <div class="wordcard" id="wc" tabindex="0" role="button" aria-label="Kartani aylantirish">
+          <div class="wordcard-in">
+            <div class="wf">mitigate<small>/ˈmɪtɪɡeɪt/ • verb</small></div>
+            <div class="wb">kamaytirmoq, yumshatmoq<small>"Trees help mitigate climate change."</small></div>
+          </div>
+        </div>
+        <div class="rep"><span>1-kun</span><span>3-kun</span><span>7-kun</span><span>21-kun</span></div>
+        <p class="note">So'z shu oraliqlarda qayta chiqadi — shunda u uzoq muddatli xotiraga o'tadi.</p>
+      </div>
+    </div>
+
+    <div class="panel" id="p4" role="tabpanel">
+      <div class="box glass">
+        <h3>Kunlik & haftalik hisobot, Reyting</h3><p>Nazorat bor joyda natija bor. Siz yolg'iz emassiz.</p>
+        <ul class="feat">
+          <li><div><b>Kunlik hisobot</b><span>Bajarilgan topshiriqlar, Blind Test aniqligi, so'zlar soni.</span></div></li>
+          <li><div><b>Haftalik hisobot</b><span>Progress tahlili, kuchli/zaif tomonlar va keyingi hafta rejasi.</span></div></li>
+          <li><div><b>Reyting (leaderboard)</b><span>Ball, streak va aniqlik bo'yicha sog'lom raqobat — motivatsiya doim yuqori.</span></div></li>
+        </ul>
+        <div class="tags"><span>Daily Report</span><span>Weekly Review</span><span>Live Ranking</span></div>
+      </div>
+      <div class="callout">
+        <h4>🏆 Ball qanday yig'iladi?</h4>
+        <ol>
+          <li><b>Kunlik vazifa</b> bajarilsa — asosiy ball.</li>
+          <li><b>Streak</b> uzilmasa — bonus ball qo'shiladi.</li>
+          <li><b>Blind Test aniqligi</b> oshsa — qo'shimcha ball va haftalik sovg'a imkoniyati.</li>
+        </ol>
+        <p class="note">Reytingni "Natija va Reyting" bo'limida ko'ring ↓</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTRUCTOR -->
+<section class="inst" id="ustoz">
+  <div class="wrap inst-grid">
+    <div class="photo reveal">
+      <div class="pic"><img src="ganisher.jpg" alt="G'anisher Otaboyev — IELTS 8.5, CELTA"></div>
+      <div class="b1 num"><big class="gold-t">8.5</big><small>IELTS Overall</small></div>
+      <div class="b2"><big class="grad-t">CELTA</big><small>Cambridge sertifikati</small></div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">Ustoz</span>
+      <h2>G'anisher <span class="grad-t">Otaboyev</span></h2>
+      <p class="lead">IELTS bo'yicha yuqori natija va xalqaro o'qituvchilik malakasini birlashtirgan mentor.</p>
+      <p class="quote">"IELTS — bu ezberlash emas, texnika va intizom. Tizim bor joyda natija keladi."</p>
+      <p class="t inst-p" style="color:var(--muted)">Darslarda nazariyadan ko'ra amaliyotga urg'u beriladi: har bir savol turi uchun aniq usul, vaqt rejasi va xatolar ustida ishlash. Har bir o'quvchi kunlik hisobot orqali ustoz nazoratida bo'ladi.</p>
+      <div class="cred">
+        <div><b>🎓 IELTS 8.5</b><span>Yuqori band darajasi — imtihon mantiqini ichidan biladi.</span></div>
+        <div><b>🌍 CELTA</b><span>Xalqaro o'qitish sertifikati — tushuntirish va metodika.</span></div>
+        <div><b>🎯 Amaliy yondashuv</b><span>Texnika, mashq, tahlil — ortiqcha nazariyasiz.</span></div>
+        <div><b>⏳ Intizom</b><span>Kunlik hisobot va reyting orqali izchillik.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BONUSES -->
+<section id="bonuslar">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow">Kurs narxiga kiritilgan</span>
+      <h2>4 ta bonus — <span class="gold-t">qo'shimcha to'lovsiz</span></h2>
+      <p class="lead">Asosiy dasturdan tashqari yana to'rtta foydali imkoniyatga ega bo'lasiz.</p>
+    </div>
+    <div class="bgrid">
+      <article class="bonus reveal"><span class="n">1</span><div class="ic">🌐</div><h3>IELTStation.com — 3 oy</h3><p>Platformaga 3 oylik to'liq kirish: mashq va mock testlar uchun.</p><span class="val">BONUS</span></article>
+      <article class="bonus reveal"><span class="n">2</span><div class="ic">🎤</div><h3>Speaking / Writing marafonlari</h3><p>Listening & Reading bilan birga Speaking va Writing'ni ham kuchaytiring.</p><span class="val">BONUS</span></article>
+      <article class="bonus reveal"><span class="n">3</span><div class="ic">👨‍🏫</div><h3>O'qituvchi bo'lib ishlash bo'yicha 2 ta dars</h3><p>Bilimingizni daromadga aylantirish: ustozlik yo'li bo'yicha amaliy maslahatlar.</p><span class="val">BONUS</span></article>
+      <article class="bonus reveal"><span class="n">4</span><div class="ic">🎁</div><h3>Haftalik sovg'alar</h3><p>Reytingda va intizomda eng yaxshilar har hafta sovg'a bilan taqdirlanadi.</p><span class="val">BONUS</span></article>
+    </div>
+    <div class="stack reveal num">
+      <div>Bonuslarning namunaviy umumiy qiymati: <s>450 000 so'm</s></div>
+      <div>Kurs bilan birga: <b class="gold-t">BEPUL</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section id="natija">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow">Natija va Reyting (Demo)</span>
+      <h2>O'quvchilar natijasi — <span class="grad-t">raqamlarda</span></h2>
+      <p class="lead">Quyidagi ismlar va ballar demo uchun to'qilgan namunalardir.</p>
+    </div>
+    <div class="res-grid">
+      <div class="cards3">
+        <div class="res glass reveal"><div class="av" style="background:linear-gradient(135deg,#6366f1,#8b5cf6)">MR</div><div><h4>Madina Rahimova</h4>
+          <div class="delta num"><small>Listening</small><span class="f">5.5</span>→<span class="t">7.5</span></div>
+          <p>"Blind Test meni eng ko'p o'zgartirdi. Raqam va ismlarni endi o'tkazib yubormayman."</p></div></div>
+        <div class="res glass reveal"><div class="av" style="background:linear-gradient(135deg,#0ea5e9,#6366f1)">JA</div><div><h4>Jasur Aliyev</h4>
+          <div class="delta num"><small>Reading</small><span class="f">6.0</span>→<span class="t">8.0</span></div>
+          <p>"T/F/NG uchun tushuntirilgan qoida hamma narsani hal qildi. Vaqt ham yetib qoladigan bo'ldi."</p></div></div>
+        <div class="res glass reveal"><div class="av" style="background:linear-gradient(135deg,#f59e0b,#f43f5e)">SK</div><div><h4>Sevinch Karimova</h4>
+          <div class="delta num"><small>Listening + Reading</small><span class="f">6.0</span>→<span class="t">7.5</span></div>
+          <p>"Kunlik hisobot va reyting tufayli bir kunni ham o'tkazmadim. Intizom — asosiy kalit."</p></div></div>
+      </div>
+
+      <div class="lb glass reveal">
+        <div class="lb-h"><b>🏆 Haftalik Reyting</b><span>DEMO</span></div>
+        <table class="num">
+          <thead><tr><th>#</th><th>Ism</th><th>Ball</th><th>Streak</th><th>Blind</th></tr></thead>
+          <tbody>
+            <tr><td class="medal">🥇</td><td><b>Jasur A.</b></td><td>1 310</td><td>🔥 21</td><td><span class="acc">91%</span></td></tr>
+            <tr><td class="medal">🥈</td><td><b>Madina R.</b></td><td>1 240</td><td>🔥 18</td><td><span class="acc">86%</span></td></tr>
+            <tr><td class="medal">🥉</td><td><b>Sevinch K.</b></td><td>1 185</td><td>🔥 17</td><td><span class="acc">84%</span></td></tr>
+            <tr><td>4</td><td>Bobur T.</td><td>1 090</td><td>🔥 14</td><td><span class="acc">79%</span></td></tr>
+            <tr><td>5</td><td>Dilnoza S.</td><td>1 025</td><td>🔥 12</td><td><span class="acc">77%</span></td></tr>
+            <tr><td>6</td><td>Azizbek M.</td><td>980</td><td>🔥 9</td><td><span class="acc">74%</span></td></tr>
+          </tbody>
+        </table>
+        <div class="lb-note">Haftalik yetakchilar sovg'a bilan taqdirlanadi. Namunaviy ma'lumot.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="book" id="joy">
+  <div class="wrap book-grid">
+    <div class="reveal">
+      <span class="eyebrow">Joy band qilish</span>
+      <h2>Yangi oqimda joyingizni band qiling</h2>
+      <p class="lead">O'rinlar cheklangan — har bir o'quvchi nazoratda bo'lishi uchun guruh kichik saqlanadi.</p>
+      <div class="price num">
+        <p>6 haftalik intensiv sprint • Yangi oqim: 15-dekabr</p>
+        <div class="big gold-t">690 000 <small style="-webkit-text-fill-color:#cfd1ff">so'm</small></div>
+        <p>💳 Bo'lib to'lash imkoniyati mavjud (namuna)</p>
+        <div class="timer" id="timer" aria-label="Boshlanishgacha qolgan vaqt">
+          <div><b id="d">00</b><small>kun</small></div><div><b id="h">00</b><small>soat</small></div><div><b id="m">00</b><small>daqiqa</small></div><div><b id="s">00</b><small>soniya</small></div>
+        </div>
+        <div class="seats">Band qilingan o'rinlar: <b>34 / 40</b> (namuna)<div class="track"><div class="fill a" data-w="85"></div></div></div>
+      </div>
+      <div class="support">
+        <div class="ic">💬</div>
+        <div><small>Savol bo'lsa:</small><b>@otaboyevv_admin</b></div>
+        <a href="https://t.me/otaboyevv_admin" target="_blank" rel="noopener">Telegramda yozish</a>
+      </div>
+    </div>
+
+    <div class="formcard reveal">
+      <form id="form" novalidate>
+        <h3>Joy band qilish uchun formani to'ldiring</h3>
+        <p>Ma'lumotlaringizni qoldiring — admin siz bilan tez orada bog'lanadi.</p>
+        <div class="f" id="f-name"><label for="name">Ism-familiya</label><input id="name" name="name" autocomplete="name" placeholder="Masalan: Madina Rahimova"><div class="msg">Iltimos, ism va familiyangizni kiriting.</div></div>
+        <div class="f" id="f-phone"><label for="phone">Telefon raqam</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+998 __ ___ __ __"><div class="msg">To'liq raqam kiriting: +998 XX XXX XX XX</div></div>
+        <div class="f" id="f-tg"><label for="tg">Telegram username <em>(ixtiyoriy)</em></label><input id="tg" name="tg" placeholder="@username" autocomplete="off"><div class="msg">Username 5–32 belgidan iborat bo'lishi kerak (harf, raqam, _).</div></div>
+        <div class="row2">
+          <div class="f" id="f-level"><label for="level">Hozirgi daraja</label>
+            <select id="level" name="level"><option value="">Tanlang…</option><option>Hali test topshirmaganman</option><option>Listening/Reading 4.5–5.5</option><option>Listening/Reading 6.0–6.5</option><option>Listening/Reading 7.0+</option></select>
+            <div class="msg">Darajangizni tanlang.</div></div>
+          <div class="f" id="f-goal"><label for="goal">Maqsad ball</label>
+            <select id="goal" name="goal"><option value="">Tanlang…</option><option>Listening/Reading 6.5+</option><option>Listening/Reading 7.0+</option><option>Listening/Reading 7.5+</option><option>Listening/Reading 8.0+</option></select>
+            <div class="msg">Maqsad ballni tanlang.</div></div>
+        </div>
+        <button class="btn btn-primary" type="submit">Joyni band qilish →</button>
+        <p class="fine">🔒 Ma'lumotlaringiz uchinchi shaxslarga berilmaydi. (Demo: hech qayerga yuborilmaydi.)</p>
+      </form>
+
+      <div class="ok" id="ok" role="status" aria-live="polite">
+        <div class="tick">✓</div>
+        <h3>Joyingiz band qilindi!</h3>
+        <p style="color:#5b6182">Rahmat, <b id="o-name"></b>. Arizangiz qabul qilindi.</p>
+        <div class="sum num">
+          <div><span>Kurs</span><b>SPRINT 5.0 Listening & Reading</b></div>
+          <div><span>Boshlanish</span><b>15-dekabr</b></div>
+          <div><span>Telefon</span><b id="o-phone"></b></div>
+          <div><span>Daraja → Maqsad</span><b id="o-lv"></b></div>
+          <div><span>Raqamingiz</span><b id="o-id"></b></div>
+        </div>
+        <ol class="steps">
+          <li><b>24 soat ichida</b> admin siz bilan bog'lanadi.</li>
+          <li>To'lov usuli va <b>bo'lib to'lash</b> shartlari tushuntiriladi.</li>
+          <li>Yopiq Telegram guruhga qo'shilasiz va <b>IELTStation.com</b> kirish beriladi.</li>
+        </ol>
+        <a class="btn btn-ghost" href="https://t.me/otaboyevv_admin" target="_blank" rel="noopener">Savol bo'lsa: @otaboyevv_admin</a>
+        <p class="fine"><a href="#" id="again" style="text-decoration:underline">Yangi ariza yuborish</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="savollar">
+  <div class="wrap">
+    <div class="head reveal" style="text-align:center"><span class="eyebrow">Savollar</span><h2>Ko'p so'raladigan savollar</h2></div>
+    <div class="faq reveal">
+      <details open><summary>Blind Test qanday ishlaydi?</summary><p>Audio savollarsiz eshittiriladi — siz faqat eshitgan raqam, ism va kalit so'zlarni yozasiz. Keyin savollar ochiladi, javoblaringiz bilan solishtirasiz va ustoz bilan xatolar tahlil qilinadi. Bu quloq fokusini va aniqlikni oshiradi.</p></details>
+      <details><summary>IELTStation.com ga 3 oylik kirish qanday beriladi?</summary><p>To'lov tasdiqlangach, admin sizga shaxsiy kirish ma'lumotlarini (yoki aktivatsiya kodini) Telegram orqali yuboradi. 3 oylik muddat kursning birinchi kunidan boshlab hisoblanadi. (Namuna javob — mijoz aniq jarayonni kiritadi.)</p></details>
+      <details><summary>Jonli darsni o'tkazib yuborsam nima bo'ladi?</summary><p>Darslar yozib olinadi va yopiq guruhda saqlanadi — istalgan vaqtda ko'rib chiqishingiz mumkin. Kunlik topshiriqlar esa reytingga ta'sir qilgani uchun ularni o'z vaqtida bajarishga harakat qiling.</p></details>
+      <details><summary>Kurs qaysi darajadagilar uchun mos?</summary><p>Taxminan 4.5–5.5 darajadan boshlab. Maqsad — Listening va Reading'da 7.5–8.0+ ga chiqish. Daraja bo'yicha shubha bo'lsa, admin bilan maslahatlashing.</p></details>
+      <details><summary>Savol bo'lsa kimga murojaat qilaman?</summary><p>Telegram orqali <a href="https://t.me/otaboyevv_admin" target="_blank" rel="noopener">@otaboyevv_admin</a> ga yozing — savollarga tez javob beriladi.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>SPRINT 5.0</b> — IELTS Listening & Reading • G'anisher Otaboyev (IELTS 8.5, CELTA)</div>
+    <div>Savol bo'lsa: <a href="https://t.me/otaboyevv_admin" target="_blank" rel="noopener">@otaboyevv_admin</a></div>
+  </div>
+</footer>
+
+<div class="mcta"><a href="#joy" class="btn btn-primary">Joy band qilish</a><a href="https://t.me/otaboyevv_admin" target="_blank" rel="noopener" class="btn btn-ghost">Telegram</a></div>
+
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+$('#burger').onclick=e=>{const o=$('#links').classList.toggle('open');e.currentTarget.setAttribute('aria-expanded',o)};
+$$('#links a').forEach(a=>a.onclick=()=>$('#links').classList.remove('open'));
+$$('.tab').forEach(t=>t.onclick=()=>{
+  $$('.tab').forEach(x=>x.setAttribute('aria-selected',x===t));
+  $$('.panel').forEach(p=>p.classList.toggle('on',p.id===t.dataset.t));
+});
+const wc=$('#wc');wc.onclick=()=>wc.classList.toggle('flip');
+wc.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();wc.classList.toggle('flip')}};
+
+const fillBars=r=>r.querySelectorAll('.fill[data-w]').forEach(f=>f.style.width=f.dataset.w+'%');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');fillBars(e.target);io.unobserve(e.target)}}),{threshold:.12});
+$$('.reveal').forEach(el=>io.observe(el));
+setTimeout(()=>{$$('.reveal').forEach(el=>{el.classList.add('in');fillBars(el)})},2500); // zaxira: hech narsa yashirin qolmasin
+
+const now=new Date();let target=new Date(now.getFullYear(),11,15,10,0,0);
+if(target<now)target=new Date(now.getFullYear()+1,11,15,10,0,0);
+function tick(){let t=Math.max(0,target-new Date());const p=n=>String(n).padStart(2,'0');
+  $('#d').textContent=p(Math.floor(t/864e5));$('#h').textContent=p(Math.floor(t/36e5)%24);
+  $('#m').textContent=p(Math.floor(t/6e4)%60);$('#s').textContent=p(Math.floor(t/1e3)%60)}
+tick();setInterval(tick,1000);
+
+const ph=$('#phone');
+function fmt(v){let d=v.replace(/\D/g,'');if(d.startsWith('998'))d=d.slice(3);d=d.slice(0,9);
+  const a=[d.slice(0,2),d.slice(2,5),d.slice(5,7),d.slice(7,9)].filter(Boolean);
+  return d.length||v.length? '+998 '+a.join(' ').trim():''}
+ph.addEventListener('input',()=>{ph.value=fmt(ph.value)});
+ph.addEventListener('focus',()=>{if(!ph.value)ph.value='+998 '});
+ph.addEventListener('blur',()=>{if(ph.value.trim()==='+998')ph.value=''});
+
+const setErr=(id,bad)=>$('#'+id).classList.toggle('err',bad);
+function validate(){
+  const name=$('#name').value.trim().split(/\s+/).filter(x=>x.length>1).length>=2;
+  const phone=ph.value.replace(/\D/g,'').length===12;
+  const tgv=$('#tg').value.trim().replace(/^@/,'');const tg=!tgv||/^[A-Za-z0-9_]{5,32}$/.test(tgv);
+  const lv=!!$('#level').value, gl=!!$('#goal').value;
+  setErr('f-name',!name);setErr('f-phone',!phone);setErr('f-tg',!tg);setErr('f-level',!lv);setErr('f-goal',!gl);
+  const first=['f-name','f-phone','f-tg','f-level','f-goal'].find(i=>$('#'+i).classList.contains('err'));
+  if(first)$('#'+first).querySelector('input,select').focus();
+  return !first;
+}
+$$('#form input,#form select').forEach(el=>el.addEventListener('input',()=>el.closest('.f').classList.remove('err')));
+$('#form').addEventListener('submit',e=>{
+  e.preventDefault();if(!validate())return;
+  $('#o-name').textContent=$('#name').value.trim();
+  $('#o-phone').textContent=ph.value;
+  $('#o-lv').textContent=$('#level').value+' → '+$('#goal').value;
+  $('#o-id').textContent='#S5-'+String(Math.floor(Math.random()*900)+100);
+  $('#form').style.display='none';$('#ok').classList.add('show');
+  $('#joy').scrollIntoView({behavior:'smooth'});
+});
+$('#again').onclick=e=>{e.preventDefault();$('#form').reset();$('#ok').classList.remove('show');$('#form').style.display='block'};
+</script>
+</body>
+</html>
